@@ -15,6 +15,12 @@ profile:
 
 selected_papers: false
 social: false
+
+announcements:
+  enabled: false
+
+latest_posts:
+  enabled: false
 ---
 
 # Jyotishka Bhattacherjee
@@ -33,7 +39,7 @@ I am exploring different areas of Physics and developing my research interests.
 
 ## Projects and Academic Work
 
-This section will feature academic projects, computational work, and other relevant academic activities.
+This section will feature academic projects, computational work, plots, and other relevant academic activities.
 
 ## Future Goals
 
@@ -41,7 +47,9 @@ I hope to gain research experience through internships, summer projects, and opp
 
 ## Our Research Group
 
-[Explore the Research Group](https://www.niser.ac.in/~jbhattacharjee/)
+To learn more about the research environment and the group's activities, please visit:
+
+**[Explore the Research Group](https://www.niser.ac.in/~jbhattacharjee/)**
 
 ## Curriculum Vitae
 
