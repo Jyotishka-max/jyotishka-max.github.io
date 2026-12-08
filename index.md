@@ -1,5 +1,4 @@
 ---
-
 layout: about
 title: Home
 permalink: /
@@ -21,9 +20,7 @@ enabled: false
 
 latest_posts:
 enabled: false
----
-
-# Jyotishka Bhattacherjee
+---# Jyotishka Bhattacherjee
 
 Welcome to my academic website. I am a Physics student at the **National Institute of Science Education and Research (NISER), Bhubaneswar, India**.
 
