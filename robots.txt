@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://Jyotishka.github.io/al-folio/sitemap.xml
+Sitemap: https://jyotishka-max.github.io/sitemap.xml
