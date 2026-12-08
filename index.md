@@ -22,7 +22,6 @@ latest_posts:
   enabled: false
 ---
 
-
 Welcome to my academic website. I am a Physics student at the **National Institute of Science Education and Research (NISER), Bhubaneswar, India**.
 
 This website presents my academic background, projects, learning experiences, and developing research interests.
