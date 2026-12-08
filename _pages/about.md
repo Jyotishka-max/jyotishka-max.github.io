@@ -2,7 +2,7 @@
 ---
 layout: about
 title: Home
-permalink: /
+permalink: /about/
 subtitle: Physics | National Institute of Science Education and Research (NISER), Bhubaneswar, India
 
 profile:
