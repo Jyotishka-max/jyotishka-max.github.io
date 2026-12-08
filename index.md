@@ -1,26 +1,26 @@
-
 ---
+
 layout: about
 title: Home
 permalink: /
 subtitle: Physics | National Institute of Science Education and Research (NISER), Bhubaneswar, India
 
 profile:
-  align: right
-  image: ""
-  image_circular: false
-  more_info: >
-    <p>National Institute of Science Education and Research</p>
-    <p>Bhubaneswar, India</p>
+align: right
+image: ""
+image_circular: false
+more_info: >
+<p>National Institute of Science Education and Research</p>
+<p>Bhubaneswar, India</p>
 
 selected_papers: false
 social: false
 
 announcements:
-  enabled: false
+enabled: false
 
 latest_posts:
-  enabled: false
+enabled: false
 ---
 
 # Jyotishka Bhattacherjee
